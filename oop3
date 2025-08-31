@@ -1,0 +1,15 @@
+class Person:
+    name = "Victor"   # Attribute (property)
+    age = 22          # Attribute
+
+    # Method (action)
+    def speak(self):
+        print("Hello, I am speaking 🗣️")
+
+# Create an object
+person1 = Person()
+
+# Use the object
+print(person1.name)   # Check the name
+print(person1.age)    # Check the age
+person1.speak()   
